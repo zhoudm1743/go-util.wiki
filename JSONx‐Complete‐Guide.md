@@ -500,4 +500,4 @@ largeJSON = nil  // 显式释放引用
 
 - 🐛 [报告问题](https://github.com/zhoudm1743/go-util/issues)
 - 💡 [功能建议](https://github.com/zhoudm1743/go-util/discussions)
-- 📧 技术支持：support@go-util.com 
+- 📧 技术支持：zhoudm1743@163.com
