@@ -1,5 +1,3 @@
-# Go-Util Wiki
-
 欢迎来到 Go-Util 的完整文档中心！
 
 ## 📖 快速导航
